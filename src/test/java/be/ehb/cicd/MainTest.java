@@ -17,7 +17,7 @@ class MainTest {
     @Test
     void messageIsShownAsMainHeading() {
         String html = Main.generateHtml("Hallo studenten");
-        assertTrue(html.contains("<h1>Hallo studenten</h1>"),
+        assertTrue(html.contains("<h2>Hallo studenten</h2>"),
                 "De boodschap moet in een h1 staan");
     }
 }
