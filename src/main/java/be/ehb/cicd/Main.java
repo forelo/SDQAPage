@@ -16,7 +16,7 @@ public class Main {
                 <title>CI/CD met GitHub Actions</title>
                 </head>
                 <body>
-                <h1>%s</h1>
+                <h2>%s</h2>
                 </body>
                 </html>
                 """.formatted(message);
